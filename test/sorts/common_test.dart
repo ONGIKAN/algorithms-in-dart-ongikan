@@ -1,5 +1,5 @@
-import 'package:algorithms/heaps/base.dart';
-import 'package:algorithms/sorts/common.dart' as sorts;
+import 'package:algorithms_ongikan/heaps/base.dart';
+import 'package:algorithms_ongikan/sorts/common.dart' as sorts;
 import 'package:test/test.dart';
 
 void main() {

@@ -1,5 +1,5 @@
-import 'package:algorithms/trees/binary_search_tree.dart';
-import 'package:algorithms/trees/red_black_tree.dart';
+import 'package:algorithms_ongikan/trees/binary_search_tree.dart';
+import 'package:algorithms_ongikan/trees/red_black_tree.dart';
 import 'package:test/test.dart';
 
 import 'binary_search_tree_test.dart';

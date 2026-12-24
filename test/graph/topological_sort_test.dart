@@ -1,6 +1,6 @@
-import 'package:algorithms/graph/simple_graph.dart';
-import 'package:algorithms/graph/topological_sort.dart';
-import 'package:algorithms/graph/vertex.dart';
+import 'package:algorithms_ongikan/graph/simple_graph.dart';
+import 'package:algorithms_ongikan/graph/topological_sort.dart';
+import 'package:algorithms_ongikan/graph/vertex.dart';
 import 'package:test/test.dart';
 
 void main() {

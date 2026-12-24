@@ -1,10 +1,18 @@
-# Algorithms in Dart
+# algorithms-in-dart-ongikan
 
-[![Dart CI](https://github.com/code-shoily/algorithms-in-dart/actions/workflows/dart.yml/badge.svg)](https://github.com/code-shoily/algorithms-in-dart/actions)
+ONGIKAN variant of the upstream [`algorithms-in-dart`](https://github.com/code-shoily/algorithms-in-dart) (MIT, baseline 1.0.0). A collection of classical data structures and algorithms implemented in Dart.
+
+> [!NOTE]
+> This is a downstream variant. Upstream code, copyright, and the upstream `LICENSE` file are preserved unchanged; see [`NOTICE`](./NOTICE) for the upstream URL, baseline commit, and license terms.
+
 [![Dart Version](https://img.shields.io/badge/dart-%3E%3D3.0.0-0175C2?logo=dart)](https://dart.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A collection of classical data structures and algorithms implemented in Dart.
+## Variant additions
+
+- **Shell Sort** — gap-reduction insertion sort (`lib/sorts/shell_sort.dart`)
+- **Cocktail Shaker Sort** — bidirectional bubble sort (`lib/sorts/cocktail_sort.dart`)
+- **`UnionFind`** — disjoint set with path compression and union by rank (`lib/graph/union_find.dart`)
 
 ## Lists
 
@@ -37,6 +45,8 @@ A collection of classical data structures and algorithms implemented in Dart.
 | Selection Sort | [`lib/sorts/selection.dart`](lib/sorts/selection.dart) | O(n²) | In-place comparison sort |
 | Heap Sort | [`lib/sorts/selection.dart`](lib/sorts/selection.dart) | O(n log n) | In-place comparison sort |
 | Merge Sort | [`lib/sorts/merge.dart`](lib/sorts/merge.dart) | O(n log n) | Stable divide-and-conquer |
+| Shell Sort | [`lib/sorts/shell_sort.dart`](lib/sorts/shell_sort.dart) | O(n log² n) avg | Diminishing gap insertion sort |
+| Cocktail Shaker Sort | [`lib/sorts/cocktail_sort.dart`](lib/sorts/cocktail_sort.dart) | O(n²) | Bidirectional bubble sort |
 | Pigeonhole Sort | [`lib/sorts/distribution.dart`](lib/sorts/distribution.dart) | O(n + range) | Integer sort |
 | Counting Sort | [`lib/sorts/distribution.dart`](lib/sorts/distribution.dart) | O(n + k) | Non-comparative integer sort |
 | Radix Sort | [`lib/sorts/distribution.dart`](lib/sorts/distribution.dart) | O(nk) | Digit-by-digit integer sort |
@@ -79,6 +89,7 @@ A collection of classical data structures and algorithms implemented in Dart.
 | Dijkstra | [`lib/graph/dijkstra.dart`](lib/graph/dijkstra.dart) | Shortest path from source (non-negative weights) |
 | Bellman-Ford | [`lib/graph/bellman_ford.dart`](lib/graph/bellman_ford.dart) | Shortest path (handles negative weights) |
 | Topological Sort | [`lib/graph/topological_sort.dart`](lib/graph/topological_sort.dart) | Kahn's algorithm for DAGs |
+| `UnionFind` | [`lib/graph/union_find.dart`](lib/graph/union_find.dart) | Disjoint set, path compression + union by rank |
 
 ## Math
 
@@ -99,8 +110,8 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  algorithms:
-    git: https://github.com/code-shoily/algorithms-in-dart.git
+  algorithms_ongikan:
+    git: https://github.com/ONGIKAN/algorithms-in-dart-ongikan.git
 ```
 
 Then run:
@@ -112,9 +123,9 @@ dart pub get
 ## Usage
 
 ```dart
-import 'package:algorithms/sorts/exchange.dart';
-import 'package:algorithms/search/interval.dart';
-import 'package:algorithms/trees/binary_search_tree.dart';
+import 'package:algorithms_ongikan/sorts/exchange.dart';
+import 'package:algorithms_ongikan/search/interval.dart';
+import 'package:algorithms_ongikan/trees/binary_search_tree.dart';
 
 void main() {
   // Sorting

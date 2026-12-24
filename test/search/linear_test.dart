@@ -1,4 +1,4 @@
-import 'package:algorithms/search/sequential.dart';
+import 'package:algorithms_ongikan/search/sequential.dart';
 import 'package:test/test.dart';
 
 void main() {

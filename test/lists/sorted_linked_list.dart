@@ -1,5 +1,5 @@
-import 'package:algorithms/heaps/base.dart';
-import 'package:algorithms/lists/sorted_linked_list.dart';
+import 'package:algorithms_ongikan/heaps/base.dart';
+import 'package:algorithms_ongikan/lists/sorted_linked_list.dart';
 import 'package:test/test.dart';
 
 void main() {

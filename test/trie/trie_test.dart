@@ -1,4 +1,4 @@
-import 'package:algorithms/trie/trie.dart';
+import 'package:algorithms_ongikan/trie/trie.dart';
 import 'package:test/test.dart';
 
 void main() {

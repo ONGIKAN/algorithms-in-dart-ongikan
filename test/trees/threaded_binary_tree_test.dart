@@ -1,4 +1,4 @@
-import 'package:algorithms/trees/threaded_binary_tree.dart';
+import 'package:algorithms_ongikan/trees/threaded_binary_tree.dart';
 import 'package:test/test.dart';
 
 void main() {

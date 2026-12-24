@@ -1,5 +1,5 @@
-import 'package:algorithms/heaps/base.dart';
-import 'package:algorithms/heaps/binary_heap.dart';
+import 'package:algorithms_ongikan/heaps/base.dart';
+import 'package:algorithms_ongikan/heaps/binary_heap.dart';
 import 'package:test/test.dart';
 
 void main() {

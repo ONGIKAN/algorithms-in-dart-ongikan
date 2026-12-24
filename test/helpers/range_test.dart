@@ -1,4 +1,4 @@
-import 'package:algorithms/helpers/range.dart';
+import 'package:algorithms_ongikan/helpers/range.dart';
 import 'package:test/test.dart';
 
 void main() {

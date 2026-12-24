@@ -1,4 +1,4 @@
-import 'package:algorithms/math/common.dart';
+import 'package:algorithms_ongikan/math/common.dart';
 import 'package:test/test.dart';
 
 void main() {

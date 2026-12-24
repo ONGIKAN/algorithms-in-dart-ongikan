@@ -1,4 +1,4 @@
-import 'package:algorithms/sorts/selection.dart';
+import 'package:algorithms_ongikan/sorts/selection.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,4 +1,4 @@
-import 'package:algorithms/sorts/merge.dart';
+import 'package:algorithms_ongikan/sorts/merge.dart';
 import 'package:test/test.dart';
 
 void main() {

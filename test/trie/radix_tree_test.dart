@@ -1,4 +1,4 @@
-import 'package:algorithms/trie/radix_tree.dart';
+import 'package:algorithms_ongikan/trie/radix_tree.dart';
 import 'package:test/test.dart';
 
 void main() {

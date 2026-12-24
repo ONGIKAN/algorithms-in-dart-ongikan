@@ -1,0 +1,14 @@
+algorithms-in-dart-ongikan
+==========================
+
+This repository is a fork/variant of the upstream project:
+
+  Upstream: https://github.com/code-shoily/algorithms-in-dart
+  Baseline commit: e32c63f203832778d70b2c9e67e99c3aba11d86b
+  Upstream version: 1.0.0
+
+The upstream `LICENSE` file is preserved byte-for-byte and remains the MIT
+license as published upstream. The additions and modifications made in this
+variant are licensed under the same MIT license as the upstream project.
+
+Upstream copyright: Copyright (c) 2024 Mafinar Khan

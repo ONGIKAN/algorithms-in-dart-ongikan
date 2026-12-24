@@ -1,4 +1,4 @@
-import 'package:algorithms/search/interval.dart';
+import 'package:algorithms_ongikan/search/interval.dart';
 import 'package:test/test.dart';
 
 void main() {

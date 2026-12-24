@@ -1,8 +1,8 @@
-name: algorithms
-description: Implementation of algorithms with Dart.
-# version: 1.0.0
-# homepage: https://www.example.com
-# author: Mafinar K <mafinar@gmail.com>
+name: algorithms_ongikan
+description: "ONGIKAN variant of algorithms-in-dart: data structures and algorithms in Dart, with shell sort, cocktail shaker sort, and union-find added."
+version: 1.0.0-ongikan.1
+homepage: https://github.com/ONGIKAN/algorithms-in-dart-ongikan
+repository: https://github.com/ONGIKAN/algorithms-in-dart-ongikan
 
 environment:
   sdk: '>=3.0.0-0 <4.0.0'

@@ -1,5 +1,5 @@
-import 'package:algorithms/graph/traversal.dart';
-import 'package:algorithms/graph/vertex.dart';
+import 'package:algorithms_ongikan/graph/traversal.dart';
+import 'package:algorithms_ongikan/graph/vertex.dart';
 import 'package:test/test.dart';
 
 void main() {

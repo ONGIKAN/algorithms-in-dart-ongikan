@@ -1,4 +1,4 @@
-import 'package:algorithms/trees/b_tree.dart';
+import 'package:algorithms_ongikan/trees/b_tree.dart';
 import 'package:test/test.dart';
 
 void main() {
